@@ -1,6 +1,8 @@
 import React from 'react';
 import './AboutUs.css';
 
+const SHOW_LEADERSHIP = false;
+
 const teamMembers = [
     {
         id: 1,
@@ -55,31 +57,33 @@ const AboutUs = () => {
             </section>
 
             {/* ===== BLOCK 3: THE EXECUTIVE TEAM ===== */}
-            <section className="about-team">
-                <div className="about-team-container">
-                    <div className="about-team-header">
-                        <p className="about-team-pre">LEADERSHIP</p>
-                        <h2 className="about-team-title">The Hands Behind the Standard</h2>
-                    </div>
+            {SHOW_LEADERSHIP && (
+                <section className="about-team">
+                    <div className="about-team-container">
+                        <div className="about-team-header">
+                            <p className="about-team-pre">LEADERSHIP</p>
+                            <h2 className="about-team-title">The Hands Behind the Standard</h2>
+                        </div>
 
-                    <div className="about-team-grid">
-                        {teamMembers.map((member) => (
-                            <div key={member.id} className="about-team-card">
-                                <div className="about-team-photo-wrapper">
-                                    <img
-                                        src={member.photo}
-                                        alt={`${member.name} - ${member.role}`}
-                                        loading="lazy"
-                                    />
+                        <div className="about-team-grid">
+                            {teamMembers.map((member) => (
+                                <div key={member.id} className="about-team-card">
+                                    <div className="about-team-photo-wrapper">
+                                        <img
+                                            src={member.photo}
+                                            alt={`${member.name} - ${member.role}`}
+                                            loading="lazy"
+                                        />
+                                    </div>
+                                    <h3 className="about-team-name">{member.name}</h3>
+                                    <p className="about-team-role">{member.role}</p>
+                                    <p className="about-team-desc">{member.description}</p>
                                 </div>
-                                <h3 className="about-team-name">{member.name}</h3>
-                                <p className="about-team-role">{member.role}</p>
-                                <p className="about-team-desc">{member.description}</p>
-                            </div>
-                        ))}
+                            ))}
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
+            )}
         </>
     );
 };
