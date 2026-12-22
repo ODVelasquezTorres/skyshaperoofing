@@ -163,6 +163,36 @@ export const DEFAULT_PROJECTS = [
             "Project Ms Clarke",
             "This project in Northwest Charlotte was about more than just replacing a roof—it was about rebuilding trust. After a difficult experience with a previous roofing company, the homeowner was understandably hesitant. We earned his confidence through transparency, professionalism, and clear communication, ultimately completing a full roof replacement through his insurance claim."
         ]
+    },
+    {
+        id: 11,
+        title: "Mrs. Janie’s Home — Full Roof Replacement",
+        tag: "Roof Replacement",
+        cover: "/janie-after-1.jpeg",
+        phases: {
+            before: [
+                "/janie-before-1.jpeg",
+                "/janie-before-2.jpeg",
+                "/janie-before-3.jpeg",
+                "/janie-before-4.jpeg",
+                "/janie-before-5.jpeg"
+            ],
+            inProgress: [
+                "/janie-during-1.jpeg",
+                "/janie-during-2.jpeg",
+                "/janie-during-3.jpeg"
+            ],
+            after: [
+                "/janie-after-1.jpeg",
+                "/janie-after-2.jpeg",
+                "/janie-after-3.jpeg",
+                "/janie-after-4.jpeg",
+                "/janie-after-5.jpeg"
+            ]
+        },
+        description: [
+            "This project in Southeast Charlotte was all about bringing the homeowner’s vision to life. Mrs. Janie chose a beautiful Terracotta shingle color from Owens Corning, giving her home a warm and distinctive look. Due to the age and condition of the roof, more than 10 sheets of plywood were replaced to ensure a safe and solid roofing structure. We completed the full roof replacement as a cash-paid project, with a focus on quality workmanship, attention to detail, and customer satisfaction."
+        ]
     }
 ];
 
